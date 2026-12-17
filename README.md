@@ -6,7 +6,7 @@ I’m a passionate Full Stack Developer focused on building scalable, secure, an
 
 - 🔭 Currently working on Full Stack and Backend Engineering projects.
 - 🌱 Exploring advanced Node.js, System Design, Microservices, and DevOps.
-- 💬 Ask me about Node.js, Express.js, REST APIs, MongoDB, MySQL, and Redis.
+- 💬 Ask me about Node.js, Express.js, REST APIs, MongoDB, MySQL, PostgreSQL, and Redis.
 - ⚡ Interested in scalable architectures, real-time systems, and distributed applications.
 
 ---
@@ -29,6 +29,7 @@ I’m a passionate Full Stack Developer focused on building scalable, secure, an
 ### Databases & ORM
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
@@ -58,16 +59,19 @@ I’m a passionate Full Stack Developer focused on building scalable, secure, an
 ## 📌 Featured Projects
 
 ### 1. MultiServices Backend
-A microservices-based social media backend.
+
+A microservices-based backend application designed for scalable and modular services.
 
 **Technologies:** Node.js, Express.js, MySQL, Prisma, Redis, RabbitMQ, Docker.
 
 ### 2. Real-Time Chat Application
+
 A real-time messaging system with modern backend architecture.
 
 **Technologies:** Node.js, Express.js, MongoDB, Socket.IO.
 
 ### 3. DevFlow
+
 A backend engineering project focused on job queues and background processing.
 
 **Technologies:** Node.js, MySQL, Prisma, Redis, BullMQ, Docker.
